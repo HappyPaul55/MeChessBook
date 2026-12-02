@@ -1,9 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Me Chess Book">
-  <rect width="64" height="64" rx="14" fill="#FFD400"/>
-  <g fill="#0C0D0A">
-    <circle cx="32" cy="18.5" r="7.5"/>
-    <rect x="25.5" y="25" width="13" height="4.5" rx="2.25"/>
-    <path d="M27.5 29.5h9l3.5 13.5h-16z"/>
-    <rect x="19" y="43" width="26" height="7" rx="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Me Chess Book — a solid ink pawn zoomed in on an electric-yellow tile">
+  <defs>
+    <clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#FFD400"/>
+    <g
+      transform="translate(4 0) translate(32 32) scale(1.9) translate(-32 -32)"
+      fill="#0C0D0A"
+    >
+      <circle cx="32" cy="18.5" r="7.5"/>
+      <rect x="25.5" y="25" width="13" height="4.5" rx="2.25"/>
+      <path d="M27.5 29.5h9l3.5 13.5h-16z"/>
+      <rect x="19" y="43" width="26" height="7" rx="2.5"/>
+    </g>
   </g>
 </svg>

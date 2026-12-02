@@ -158,8 +158,8 @@ must be updated before anything else that collects personal data is added.
 
 ## Icons and fonts
 
-- Icons are generated from `public/icons/brand-mark.svg` (a yellow tile with an
-  ink chess pawn) with `bun run icons` (the `favicons` package via
+- Icons are generated from `public/icons/brand-mark.svg` (a zoomed-in ink chess
+  pawn on a yellow tile) with `bun run icons` (the `favicons` package via
   `scripts/generate-icons.mjs`). The social/Open Graph image is
   `public/icons/apple-touch-icon-1024x1024.png`.
 - Fonts are self-hosted latin-subset woff2 files in `public/fonts/`. The **site**

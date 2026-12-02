@@ -16,7 +16,12 @@ const { size = 28, class: className = "" } = Astro.props;
   class={`shrink-0 ${className}`}
 >
   <rect width="64" height="64" rx="14" fill="#FFD400"></rect>
-  <g fill="#0C0D0A">
+  <!-- The favicon's pawn, inset to 140% and nudged right so the yellow tile
+       keeps its full silhouette against the ink header and footer. -->
+  <g
+    transform="translate(3 0) translate(32 32) scale(1.4) translate(-32 -32)"
+    fill="#0C0D0A"
+  >
     <circle cx="32" cy="18.5" r="7.5"></circle>
     <rect x="25.5" y="25" width="13" height="4.5" rx="2.25"></rect>
     <path d="M27.5 29.5h9l3.5 13.5h-16z"></path>
