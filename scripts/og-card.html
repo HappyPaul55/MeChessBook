@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Me Chess Book — social card</title>
+    <style>
+      /*
+       * One source layout, two social sizes. The card fills the viewport and
+       * every size is stated against a 630px-tall reference (1rem = 10px there,
+       * so the numbers below read in the same units the design was drawn in),
+       * which is what lets the 1200×630 Open Graph card and the 1280×640 GitHub
+       * social preview come out of this one file. Render it with
+       * `bun run cards` rather than opening it and taking a screenshot by hand.
+       */
+      @font-face {
+        font-family: "Space Grotesk";
+        font-weight: 300 700;
+        src: url("../public/fonts/space-grotesk-latin.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Space Mono";
+        font-weight: 400;
+        src: url("../public/fonts/space-mono-latin-400.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Space Mono";
+        font-weight: 700;
+        src: url("../public/fonts/space-mono-latin-700.woff2") format("woff2");
+      }
+
+      * {
+        margin: 0;
+        box-sizing: border-box;
+      }
+      html {
+        /* 630px ÷ 63 = 10px, the reference the sizes below were drawn at. */
+        font-size: calc(100vh / 63);
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+      }
+      body {
+        position: relative;
+        overflow: hidden;
+        background-color: #0c0d0a;
+        background-image: radial-gradient(
+          rgba(250, 250, 244, 0.09) 1px,
+          transparent 1.5px
+        );
+        background-size: 24px 24px;
+        color: #fafaf4;
+        font-family: "Space Grotesk", sans-serif;
+        display: flex;
+        flex-direction: column;
+      }
+      .rule {
+        flex: none;
+        height: 0.7rem;
+        background: #ffd400;
+      }
+      main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6rem;
+        padding: 0 6rem;
+      }
+      .mark {
+        flex: none;
+        width: 17rem;
+        height: 17rem;
+      }
+      .mark svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+        filter: drop-shadow(1.3rem 1.3rem 0 rgba(250, 250, 244, 0.13));
+      }
+      .copy {
+        max-width: 63rem;
+      }
+      .tag {
+        font-family: "Space Mono", monospace;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.13em;
+        font-size: 1.75rem;
+        color: #ffd400;
+      }
+      h1 {
+        margin-top: 0.9rem;
+        font-size: 7.6rem;
+        line-height: 0.96;
+        letter-spacing: -0.035em;
+        font-weight: 700;
+        color: #fafaf4;
+      }
+      p {
+        margin-top: 2.2rem;
+        max-width: 57rem;
+        font-size: 2.35rem;
+        line-height: 1.45;
+        color: rgba(250, 250, 244, 0.72);
+      }
+      .chips {
+        margin-top: 2.6rem;
+        display: flex;
+        gap: 1.2rem;
+        font-family: "Space Mono", monospace;
+        font-weight: 700;
+        font-size: 1.65rem;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+      }
+      .chip {
+        padding: 0.8rem 1.7rem;
+        border: 0.16rem solid rgba(250, 250, 244, 0.28);
+        border-radius: 99rem;
+        color: rgba(250, 250, 244, 0.72);
+      }
+      .chip--accent {
+        border-color: #ffd400;
+        color: #ffd400;
+      }
+      footer {
+        flex: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+        padding: 1.5rem 6rem;
+        border-top: 0.1rem solid rgba(250, 250, 244, 0.16);
+        font-family: "Space Mono", monospace;
+        font-size: 1.45rem;
+        color: rgba(250, 250, 244, 0.5);
+      }
+      footer strong {
+        font-weight: 700;
+        color: #ffd400;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="rule"></div>
+    <main>
+      <div class="mark">
+        <!-- The header mark, so the card keeps the yellow tile's full silhouette. -->
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#FFD400" />
+          <g
+            transform="translate(3 0) translate(32 32) scale(1.4) translate(-32 -32)"
+            fill="#0C0D0A"
+          >
+            <circle cx="32" cy="18.5" r="7.5" />
+            <rect x="25.5" y="25" width="13" height="4.5" rx="2.25" />
+            <path d="M27.5 29.5h9l3.5 13.5h-16z" />
+            <rect x="19" y="43" width="26" height="7" rx="2.5" />
+          </g>
+        </svg>
+      </div>
+      <div class="copy">
+        <div class="tag">// for lichess players</div>
+        <h1>Me Chess Book</h1>
+        <p>
+          Fetch your Lichess games, find the interesting moment in each one,
+          and lay them out ready to print and bind.
+        </p>
+        <div class="chips">
+          <span class="chip">A4 / A5</span>
+          <span class="chip chip--accent">Lichess</span>
+          <span class="chip">No account</span>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <span>chess-book.happypaul55.com</span>
+      <span><strong>//</strong> strongest game first</span>
+    </footer>
+    <div class="rule"></div>
+  </body>
+</html>

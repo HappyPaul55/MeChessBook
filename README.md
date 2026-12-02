@@ -171,6 +171,16 @@ must be updated before anything else that collects personal data is added.
   `--font-mono` tokens. `scripts/fetch-fonts.mjs` re-downloads all of them from
   Google Fonts.
 
+## Social cards
+
+- `public/og-image.png` (1200×630) is the Open Graph / Twitter card, served by
+  `Seo.astro` with a version query that is bumped whenever the card changes.
+- `.github/social-preview.png` (1280×640) is the GitHub repository social
+  preview. GitHub does not pick it up on its own: upload it by hand under
+  Settings → General → Social preview.
+- Both are rendered from `scripts/og-card.html` with `bun run cards` (Playwright,
+  via `scripts/render-cards.ts`; run `bunx playwright install chromium` once).
+
 ## SEO, headers and caching
 
 - Unique `<title>`, meta description and canonical URL per indexable page; Open
