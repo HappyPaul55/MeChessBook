@@ -160,8 +160,7 @@ must be updated before anything else that collects personal data is added.
 
 - Icons are generated from `public/icons/brand-mark.svg` (a zoomed-in ink chess
   pawn on a yellow tile) with `bun run icons` (the `favicons` package via
-  `scripts/generate-icons.mjs`). The social/Open Graph image is
-  `public/icons/apple-touch-icon-1024x1024.png`.
+  `scripts/generate-icons.mjs`).
 - Fonts are self-hosted latin-subset woff2 files in `public/fonts/`. The **site**
   uses Space Grotesk (display + body, variable 300–700) and Space Mono
   (labels, 400/700); the **book** uses Anton (display) and Roboto (body, variable
