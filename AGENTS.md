@@ -27,6 +27,7 @@ bun run check     # astro check — types for everything except the tests
 bun test          # unit tests (pipeline, packing, i18n, hashing)
 bun run check:pdf # build + render PDFs and assert print quality (needs Playwright)
 bun run icons     # regenerate public/icons from public/icons/brand-mark.svg
+bun run cards     # render public/og-image.png and .github/social-preview.png
 bun run fonts     # re-download the self-hosted woff2 files
 ```
 
